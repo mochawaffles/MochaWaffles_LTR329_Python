@@ -4,16 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "MochaWaffles_LTR329"
-version = "0.0.4"
+version = "0.0.5"
 authors = [
     { name="MochaWaffles", email="mochawaffles.mw@gmail.com" }
 ]
 description = "Python library for interfacing with MochaWaffles LTR329 Breakout Board"
 readme = "README.md"
 requires-python = ">=3.9"
-dependencies = [
-    "smbus2>=0.6.1",
-]
 classifiers = [
     "Programming Language :: Python :: 3",
     "Operating System :: OS Independent",
