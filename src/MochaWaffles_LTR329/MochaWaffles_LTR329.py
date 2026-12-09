@@ -19,7 +19,6 @@ class ltr329:
         ''' convert integer to binary string '''
         return f"{n:08b}"
 
-    
     def bin_to_hex(self, bn):
         ''' convert binary to hex '''
         return int(hex(int(bn, 2)), 16)
@@ -28,6 +27,7 @@ class ltr329:
         with SMBus(1) as bus:
             bus.write_byte_data(self.addr, self.control, 0x02)
         time.sleep(1)
+        
     def read_part_id(self):
         '''
         retrieve part id
